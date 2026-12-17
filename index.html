@@ -13,8 +13,8 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dorothée Murail">
-<meta property="og:title" content="Dorothée Murail ・ Photographer, filmmaker & curator">
-<meta property="og:description" content="Photography, film and curation. Paris, after six years in Tokyo.">
+<meta property="og:title" content="Dorothée Murail ・ Event & image project coordination">
+<meta property="og:description" content="Event and image projects for luxury houses and cultural institutions. Paris, after six years in Tokyo.">
 <meta property="og:url" content="https://www.dorothee-murail.com/">
 <meta property="og:image" content="https://www.dorothee-murail.com/images/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,8 +23,8 @@
 <meta property="og:locale" content="en_GB">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Dorothée Murail ・ Photographer, filmmaker & curator">
-<meta name="twitter:description" content="Photography, film and curation. Paris, after six years in Tokyo.">
+<meta name="twitter:title" content="Dorothée Murail ・ Event & image project coordination">
+<meta name="twitter:description" content="Event and image projects for luxury houses and cultural institutions. Paris, after six years in Tokyo.">
 <meta name="twitter:image" content="https://www.dorothee-murail.com/images/share.jpg">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;1,9..40,300&family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
 <style>
@@ -79,6 +79,16 @@ body.home-active .nav-links a.active{border-bottom-color:rgba(246,244,240,.96)}
 
 /* COMMISSIONS */
 .commissions-section{margin-bottom:64px}
+.cases{margin-bottom:110px}
+.cases-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:52px;row-gap:56px}
+.case{border-top:1px solid var(--line);padding-top:28px}
+.case-kicker{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);margin-bottom:14px}
+.case-title{font-family:var(--serif);font-size:1.9rem;font-weight:400;line-height:1.1;margin-bottom:6px}
+.case-sub{font-size:.76rem;color:var(--mid);font-style:italic;margin-bottom:22px}
+.case-text{font-family:var(--serif);font-size:1.05rem;line-height:1.75;margin-bottom:20px}
+.case-meta{font-size:.72rem;letter-spacing:.06em;color:var(--ink);line-height:1.8}
+.case-note{margin-top:14px;font-family:var(--serif);font-size:.92rem;font-style:italic;color:var(--mid)}
+@media(max-width:720px){.cases-grid{grid-template-columns:1fr}}
 .commissions-label{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);margin-bottom:28px;padding-bottom:12px;border-bottom:1px solid var(--line)}
 .photo-note{font-size:.72rem;color:var(--mid);font-style:italic;margin-top:8px}
 .photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-bottom:12px}
@@ -289,8 +299,8 @@ nav{padding:16px 22px;flex-direction:column;align-items:flex-start;gap:10px}
   "name": "Dorothée Murail",
   "url": "https://www.dorothee-murail.com/",
   "image": "https://www.dorothee-murail.com/images/portrait.jpg",
-  "jobTitle": "Photographer, filmmaker and curator",
-  "description": "French photographer, filmmaker and curator based in Paris. Photography, film and curation.",
+  "jobTitle": "Event and image project coordinator",
+  "description": "Event and image project coordinator based in Paris, after six years in Tokyo. Projects for luxury houses and cultural institutions.",
   "alumniOf": ["La Cambre", "Les Gobelins"],
   "knowsLanguage": ["en", "fr", "ja"],
   "sameAs": ["https://www.instagram.com/aka_artproject/"]
@@ -322,6 +332,28 @@ nav{padding:16px 22px;flex-direction:column;align-items:flex-start;gap:10px}
 <!-- WORK -->
 <div id="work" class="page">
   <div class="work-inner">
+    <section class="cases fade">
+      <p class="commissions-label">Coordination ・ Selected cases</p>
+      <div class="cases-grid">
+        <article class="case">
+          <p class="case-kicker">Event ・ 2023</p>
+          <h2 class="case-title">Cartier Ginza, 20th anniversary</h2>
+          <p class="case-sub">Cartier Japan ・ Ginza boutique, Tokyo</p>
+          <p class="case-text">For the 20th anniversary of the Ginza boutique, I imagined a portrait studio inspired by Studio Harcourt, set within the VIP evening. I designed the set-up and ran it with the boutique team and the event agency.</p>
+          <p class="case-meta">Role: concept, coordination, photography<br>40 guests ・ €6k budget, held</p>
+          <p class="case-note">Private event. Images available on request.</p>
+        </article>
+        <article class="case">
+          <p class="case-kicker">Film ・ 2023–24</p>
+          <h2 class="case-title">Cartier Japan, internal film</h2>
+          <p class="case-sub">Cartier Japan ・ Cartier Tokyo Lab</p>
+          <p class="case-text">Following the Ginza evening, Cartier Japan entrusted me with an internal film presenting a new client service. I selected the providers and coordinated with the local team and the Cartier Tokyo Lab. Approved by headquarters, it was shown to 350 employees in Japan and France.</p>
+          <p class="case-meta">Role: concept and coordination<br>€10k budget</p>
+          <p class="case-note">Internal project. Not published.</p>
+        </article>
+      </div>
+    </section>
+    <p class="commissions-label">Exhibitions ・ Film ・ Personal work</p>
     <div class="projects-grid fade">
 
         <div class="project-item" onclick="showProject('shapeoflight')">
@@ -343,7 +375,7 @@ nav{padding:16px 22px;flex-direction:column;align-items:flex-start;gap:10px}
           </div>
           <div class="project-meta">
             <span class="project-title">AKA</span>
-            <span class="project-year">2020-2022</span>
+            <span class="project-year">2019–2024</span>
           </div>
           <p class="project-caption">Short Film ・ Centre Pompidou, 8 international festivals</p>
         </div>
@@ -611,7 +643,7 @@ nav{padding:16px 22px;flex-direction:column;align-items:flex-start;gap:10px}
           </div>
           <div class="pp-meta-row">
             <p class="pp-meta-label">Year</p>
-            <p class="pp-meta-value">Filmed 2019 ・ Released 2020</p>
+            <p class="pp-meta-value">Filmed 2019<br>Festivals 2020–2022<br>Installation, Nuit Blanche Kyoto 2024</p>
           </div>
           <div class="pp-meta-row">
             <p class="pp-meta-label">Awards</p>
@@ -620,6 +652,10 @@ nav{padding:16px 22px;flex-direction:column;align-items:flex-start;gap:10px}
           <div class="pp-meta-row">
             <p class="pp-meta-label">Presented at</p>
             <p class="pp-meta-value">Centre Pompidou, Paris<br>Nuit Blanche Kyoto ・ solo show<br>8 international festivals</p>
+          </div>
+          <div class="pp-meta-row">
+            <p class="pp-meta-label">Installation ・ Nuit Blanche Kyoto, 2024</p>
+            <p class="pp-meta-value">I coordinated the installation with Zen House gallery and scenographer Erika Yamao, as well as the printed materials. Attendance exceeded expectations: the gallery opened a second space to welcome the public.</p>
           </div>
         </div>
       </div>
@@ -785,7 +821,7 @@ nav{padding:16px 22px;flex-direction:column;align-items:flex-start;gap:10px}
       <div class="stats-row">
         <div class="stat"><span class="stat-n">18</span><span class="stat-l">works</span></div>
         <div class="stat"><span class="stat-n">4</span><span class="stat-l">acquisitions</span></div>
-        <div class="stat"><span class="stat-n">80+</span><span class="stat-l">opening guests</span></div>
+        <div class="stat"><span class="stat-n">200</span><span class="stat-l">opening guests</span></div>
       </div>
       <div class="sol-gallery fade">
         <div class="sol-section-label">Artwork</div>
@@ -871,10 +907,10 @@ nav{padding:16px 22px;flex-direction:column;align-items:flex-start;gap:10px}
     <div class="about-col">
       <h1 class="about-name">Dorothée<br>Murail<span class="about-name-jp">ムライ・ドロテ</span></h1>
       <p class="about-bio">
-        Dorothée Murail is a French photographer, filmmaker and curator. After six years living and working in Japan, she is now based in Paris.<br><br>
-        Her projects often begin with an image, before words. They then develop through visual associations, research and collaborations, until they find the form (photograph, film or exhibition) that is their own.<br><br>
-        A graduate of La Cambre and Les Gobelins, she has spent more than ten years developing a practice at the crossroads of the still and moving image. Her personal work has been shown at the Centre Pompidou and Nuit Blanche Kyoto, among others. In 2025 she curated <em>Shape of Light</em>, the first solo exhibition of the painter Lin Syouki, in Tokyo.<br><br>
-        Alongside her personal practice, she collaborates with houses and institutions such as Cartier and Dior.
+        Dorothée Murail coordinates image and event projects for luxury houses and cultural institutions. After six years living and working in Japan, she is now based in Paris.<br><br>
+        Trained as a photographer at La Cambre and Les Gobelins, she gradually took charge of everything that surrounds the image: shoots, events, client experiences. She sees an event as an extension of a house's world, a moment its guests carry with them.<br><br>
+        In Tokyo, she created a portrait studio inspired by Studio Harcourt for the 20th anniversary of Cartier Ginza. The Maison then entrusted her with an internal film, later shown to 350 employees in Japan and France. In 2025 she conceived and coordinated <em>Shape of Light</em>, the first immersive exhibition of the painter Lin Syouki, at KURA in Tokyo. Her own film <em>AKA</em> has been screened at the Centre Pompidou and installed at Nuit Blanche Kyoto.<br><br>
+        Over the past ten years, she has worked with houses such as Cartier, Dior Beauté, Boucheron and Maison Margiela.
       </p>
     </div>
   </div>
@@ -885,7 +921,7 @@ nav{padding:16px 22px;flex-direction:column;align-items:flex-start;gap:10px}
   <div class="contact-inner fade">
     <h2 class="contact-title">Let's work<br>together.</h2>
     <a href="mailto:contact@dorothee-murail.com" class="contact-email">contact@dorothee-murail.com</a>
-    <p class="contact-note">Based in Paris ・ six years in Tokyo.<br>Commissions, collaborations, and curatorial projects.</p>
+    <p class="contact-note">Based in Paris ・ six years in Tokyo.<br>Event and image projects for luxury houses and cultural institutions.</p>
   </div>
 </div>
 
